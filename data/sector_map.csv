@@ -1,0 +1,351 @@
+vendor_key,sector,basis
+microsoft,Hyperscalers,hyperscaler (added to user's list)
+google,Hyperscalers,hyperscaler
+apple,Hyperscalers,hyperscaler
+aws,Hyperscalers,hyperscaler (Amazon)
+meta platforms,Hyperscalers,hyperscaler
+claris,Hyperscalers,Apple subsidiary (FileMaker)
+cisco,Large vendors,rev ~$55bn
+broadcom,Large vendors,rev ~$50bn+ (incl. VMware)
+vmware,Large vendors,Broadcom
+adobe,Large vendors,rev ~$22bn
+oracle,Large vendors,rev ~$55bn
+oracle corporation,Large vendors,rev ~$55bn
+ibm,Large vendors,rev ~$62bn
+fortinet,Large vendors,rev ~$6bn
+palo alto networks,Large vendors,rev ~$9bn
+arista,Large vendors,rev ~$7bn+
+hewlett packard enterprise (hpe),Large vendors,rev ~$30bn
+hp inc.,Large vendors,rev ~$53bn
+dell,Large vendors,rev ~$95bn
+siemens,Large vendors,rev ~$80bn
+sap,Large vendors,rev ~$37bn
+servicenow,Large vendors,rev ~$11bn+
+qualcomm,Large vendors,rev ~$40bn
+splunk,Large vendors,owned by Cisco
+atlassian,Large vendors,rev ~$5.2bn FY25
+langflow,Large vendors,IBM (via DataStax acquisition)
+langflow-ai,Large vendors,IBM (via DataStax acquisition)
+datastax,Large vendors,IBM (acquired 2025)
+mitel,Mid-market & small vendors,private; rev <$5bn
+ivanti,Mid-market & small vendors,private; rev <$5bn
+sonicwall,Mid-market & small vendors,private; rev <$5bn
+papercut,Mid-market & small vendors,private; rev <$5bn
+citrix,Mid-market & small vendors,Cloud Software Group; revenue unclear -> default mid (user's rule)
+check point,Mid-market & small vendors,rev ~$2.6bn
+f5,Mid-market & small vendors,rev ~$3bn
+jfrog,Mid-market & small vendors,rev ~$0.5bn
+plex,Mid-market & small vendors,private; small
+acronis,Mid-market & small vendors,private; rev <$5bn
+berriai,Mid-market & small vendors,startup (LiteLLM); open-core company
+n-able,Mid-market & small vendors,rev ~$0.5bn
+trueconf,Mid-market & small vendors,private; small
+barracuda networks,Mid-market & small vendors,private; rev <$5bn
+ubiquiti,Mid-market & small vendors,rev ~$2.5bn
+ubiquiti inc,Mid-market & small vendors,rev ~$2.5bn
+six apart,Mid-market & small vendors,private; small (Movable Type)
+mikrotik,Mid-market & small vendors,private; small
+trellix,Mid-market & small vendors,private; rev <$5bn
+smartertools,Mid-market & small vendors,private; small
+litespeed,Mid-market & small vendors,private; small
+ahsay,Mid-market & small vendors,private; small
+beyondtrust,Mid-market & small vendors,private; rev <$5bn
+jetbrains,Mid-market & small vendors,private; rev <$5bn
+veeam,Mid-market & small vendors,private; rev ~$2bn
+zammad gmbh,Mid-market & small vendors,small company
+zammad,Mid-market & small vendors,small company
+quantum,Mid-market & small vendors,rev ~$0.3bn
+gitlab,Mid-market & small vendors,rev ~$0.9bn (user's example)
+collabora,Mid-market & small vendors,small company
+eg secure solutions,Mid-market & small vendors,small company (SiteGuard)
+rocket software,Mid-market & small vendors,private; rev <$5bn
+openwave messaging limited,Mid-market & small vendors,small company
+perforce,Mid-market & small vendors,private; rev <$5bn
+signalwire,Mid-market & small vendors,small company (FreeSWITCH)
+carel,Mid-market & small vendors,rev ~EUR0.6bn
+onlyoffice,Mid-market & small vendors,small company (Ascensio)
+optimizely,Mid-market & small vendors,private; rev <$5bn
+ping identity,Mid-market & small vendors,private; rev <$5bn
+vates,Mid-market & small vendors,small company (XCP-ng)
+connectwise,Mid-market & small vendors,private; rev <$5bn
+synacor,Mid-market & small vendors,small company (Zimbra)
+aquasecurity,Mid-market & small vendors,private; small
+solarwinds,Mid-market & small vendors,rev ~$0.8bn
+soliton systems k.k,Mid-market & small vendors,small company
+sangoma,Mid-market & small vendors,rev ~$0.25bn
+daemon,Mid-market & small vendors,small company (Disc Soft / DAEMON Tools)
+progress,Mid-market & small vendors,rev ~$1bn (user's example)
+progress software corporation,Mid-market & small vendors,rev ~$1bn (user's example)
+zyxel,Mid-market & small vendors,rev <$5bn
+wso2,Mid-market & small vendors,private; small
+trend micro,Mid-market & small vendors,rev ~$1.8bn
+marimo,Mid-market & small vendors,startup; open-core company
+webpros,Mid-market & small vendors,private; rev <$5bn (cPanel/Plesk)
+metabase,Mid-market & small vendors,startup; open-core company
+kestra,Mid-market & small vendors,startup; open-core company
+simplehelp,Mid-market & small vendors,small company
+ptc,Mid-market & small vendors,rev ~$2.3bn
+gpustack,Mid-market & small vendors,startup
+netcore,Mid-market & small vendors,router vendor (Netis); revenue unclear -> default mid
+frappe,Mid-market & small vendors,small company (ERPNext); open-core
+nocodb,Mid-market & small vendors,startup; open-core
+wolfssl,Mid-market & small vendors,small company (dual-licensed)
+limesurvey,Mid-market & small vendors,small company
+d-link,Mid-market & small vendors,rev ~$0.6bn
+gravitational,Mid-market & small vendors,startup (Teleport)
+elastic,Mid-market & small vendors,rev ~$1.5bn
+mattermost,Mid-market & small vendors,startup; open-core
+directus,Mid-market & small vendors,startup; open-core
+payloadcms,Mid-market & small vendors,startup (acq. by Figma; Figma rev <$5bn)
+mariadb,Mid-market & small vendors,small company
+coollabsio,Mid-market & small vendors,small company (Coolify)
+mobi-com polska sp. z o.o.,Mid-market & small vendors,small company (stunnel)
+canonical,Mid-market & small vendors,private; rev <$1bn
+hashicorp,Large vendors,IBM (acquired 2025)
+grafana,Mid-market & small vendors,private; rev <$5bn
+espressif,Mid-market & small vendors,rev ~$0.3bn
+sixlabors,Mid-market & small vendors,small company (ImageSharp; commercial license)
+humhub,Mid-market & small vendors,small company
+spree,Mid-market & small vendors,small company (Spree Commerce)
+vercel,Mid-market & small vendors,startup
+ollama,Mid-market & small vendors,startup
+openfga,Open source,CNCF project
+siderolabs,Mid-market & small vendors,startup (Talos)
+vendurehq,Mid-market & small vendors,small company
+cisco systems,Large vendors,rev ~$55bn
+linux,Open source,community OSS (kernel)
+apache,Open source,Apache Software Foundation
+apache software foundation,Open source,Apache Software Foundation
+php group,Open source,community OSS
+drupal,Open source,community OSS CMS
+wordpress,Open source,"WordPress core (community OSS); plugins are separate vendors"
+osgeo,Open source,foundation OSS (GeoServer)
+openbsd,Open source,community OSS
+gnu,Open source,community OSS
+typo3,Open source,community OSS CMS
+gitea,Open source,community OSS
+mlflow,Open source,Linux Foundation project
+vite,Open source,community OSS
+vitejs,Open source,community OSS
+nx,Open source,widely used OSS build tool (Nx Console)
+tanstack,Open source,widely used OSS library
+validator,Open source,community OSS (Nu Html Checker)
+kludex,Open source,widely used OSS library (Starlette)
+project monai,Open source,community OSS (medical imaging AI)
+unrealircd,Open source,community OSS IRC server
+ffmpeg,Open source,community OSS
+red hat,Open source,"Red Hat as CNA for upstream OSS in RHEL; non-RHEL Red Hat products overridden to Large vendors (IBM) in analyze.py"
+mozilla,Open source,foundation OSS
+openclaw,Open source,community OSS AI agent
+legion of the bouncy castle inc.,Open source,community OSS crypto library
+openemr,Open source,community OSS (healthcare EHR)
+curl,Open source,community OSS
+sqlite,Open source,public-domain OSS
+wireshark foundation,Open source,foundation OSS
+imagemagick,Open source,community OSS
+freebsd,Open source,community OSS
+fogproject,Open source,community OSS
+openssl,Open source,foundation OSS
+openssl projects,Open source,foundation OSS
+freerdp,Open source,community OSS
+erlang,Open source,community OSS
+the document foundation,Open source,foundation OSS (LibreOffice)
+dolibarr,Open source,community OSS ERP
+strukturag,Open source,OSS libraries (libheif/libde265)
+x.org,Open source,foundation OSS
+netatalk,Open source,community OSS
+rabbitmq,Open source,OSS broker
+wekan,Open source,community OSS
+python-pillow,Open source,community OSS library
+significant-gravitas,Open source,community OSS (AutoGPT)
+akaunting,Open source,community OSS
+sparklemotion,Open source,community OSS (nokogiri)
+pear,Open source,PHP community infrastructure
+ohler55,Open source,widely used Ruby gem (oj)
+the gnu c library,Open source,community OSS
+pac4j,Open source,community OSS library
+joomla! project,Open source,community OSS CMS
+nodejs,Open source,OpenJS Foundation
+samba,Open source,community OSS
+mastodon,Open source,community OSS
+grokability,Open source,community OSS (Snipe-IT)
+jeremyevans,Open source,widely used Ruby library (rodauth)
+strongswan,Open source,community OSS
+wwbn,Open source,community OSS (AVideo)
+logseq,Open source,community OSS
+faye,Open source,widely used Ruby library
+gnupg,Open source,community OSS
+roundcube,Open source,community OSS
+parse-community,Open source,community OSS
+videolan,Open source,community OSS (VLC)
+dgtlmoon,Open source,community OSS (changedetection.io)
+sglang,Open source,community OSS (LLM serving)
+dnsmasq,Open source,community OSS
+thorsten,Open source,community OSS (phpMyFAQ)
+advplyr,Open source,community OSS (audiobookshelf)
+python software foundation,Open source,foundation OSS
+gogs,Open source,community OSS
+kubeflow,Open source,CNCF project
+oauth2-proxy,Open source,community OSS
+undici,Open source,OpenJS / Node.js project
+nicolargo,Open source,community OSS (Glances)
+nlnet labs,Open source,foundation OSS (Unbound)
+rustcrypto,Open source,community OSS
+labstack,Open source,community OSS (Echo)
+oisf,Open source,foundation OSS (Suricata)
+glpi-project,Open source,community OSS
+sigstore,Open source,OpenSSF project
+opnsense,Open source,community OSS
+vllm-project,Open source,community OSS (LLM serving)
+davegamble,Open source,widely used library (cJSON)
+openziti,Open source,community OSS
+ruby-concurrency,Open source,community OSS library
+gnome,Open source,foundation OSS
+elysiajs,Open source,community OSS
+stephan muelle,Open source,OSS library (libkcapi)
+juneandgreen,Plugins & small projects,small JS library (sm-crypto)
+birkir,Plugins & small projects,small project (prime CMS)
+elecv2,Plugins & small projects,small project (elecV2P)
+doramart,Plugins & small projects,small project (DoraCMS)
+siteboon,Plugins & small projects,small project (claudecodeui)
+boxlite-ai,Plugins & small projects,small project
+saturday drive,Plugins & small projects,WordPress plugin (Ninja Forms)
+wiedehopf,Plugins & small projects,small project (readsb)
+rejetto,Plugins & small projects,single-maintainer project (HFS)
+vanderbilt university,Plugins & small projects,academic project (REDCap); not a vendor
+idunno,Plugins & small projects,small .NET library (AntiCsrf)
+joomshaper,Plugins & small projects,Joomla/WordPress extension vendor
+pluginsglpi,Plugins & small projects,GLPI plugin
+balbooa,Plugins & small projects,Joomla extension
+joomlack,Plugins & small projects,Joomla extension
+mirasvit,Plugins & small projects,Magento extension
+icagenda,Plugins & small projects,Joomla extension
+widget factory,Plugins & small projects,Joomla extension
+n/a,Plugins & small projects,no vendor on record -> catch-all
+github,Hyperscalers,Microsoft subsidiary (tail review)
+golang.org/x/net,Hyperscalers,Google-maintained Go module (tail review)
+openai,Large vendors,reported rev >$10bn 2025 (tail review)
+bytedance,Large vendors,private; rev >$100bn (tail review)
+square,Large vendors,Block Inc.; rev ~$24bn (tail review)
+kohler,Large vendors,private; rev ~$8bn (tail review)
+flowiseai,Large vendors,Workday (acquired 2025); rev ~$8bn (tail review)
+redhatinsights,Large vendors,Red Hat own product (IBM) (tail review)
+anthropics,Mid-market & small vendors,revenue unclear -> default mid (user's rule) (tail review)
+mongodb inc.,Mid-market & small vendors,rev ~$2bn (tail review)
+suse,Mid-market & small vendors,rev ~$0.7bn (tail review)
+anysphere,Mid-market & small vendors,startup (Cursor) (tail review)
+appwrite,Mid-market & small vendors,startup; open-core (tail review)
+artifex software,Mid-market & small vendors,small company (MuPDF/Ghostscript) (tail review)
+basecamp,Mid-market & small vendors,small company (tail review)
+bitwarden,Mid-market & small vendors,private; small (tail review)
+budibase,Mid-market & small vendors,startup; open-core (tail review)
+baserow,Mid-market & small vendors,startup; open-core (tail review)
+craftcms,Mid-market & small vendors,small company (Pixel & Tonic) (tail review)
+fleetdm,Mid-market & small vendors,startup; open-core (tail review)
+hasura,Mid-market & small vendors,startup (tail review)
+hex-rays,Mid-market & small vendors,small company (IDA Pro) (tail review)
+hoppscotch,Mid-market & small vendors,startup; open-core (tail review)
+makeplane,Mid-market & small vendors,startup (Plane) (tail review)
+medusajs,Mid-market & small vendors,startup; open-core (tail review)
+mindsdb,Mid-market & small vendors,startup (tail review)
+minio,Mid-market & small vendors,startup (tail review)
+n8n,Mid-market & small vendors,startup; open-core (tail review)
+n8n-io,Mid-market & small vendors,startup; open-core (tail review)
+nextcloud,Mid-market & small vendors,small company (tail review)
+opennebula systems,Mid-market & small vendors,small company (tail review)
+pimcore,Mid-market & small vendors,small company (tail review)
+portainer,Mid-market & small vendors,startup (tail review)
+pomerium,Mid-market & small vendors,startup (tail review)
+rocket.chat,Mid-market & small vendors,startup; open-core (tail review)
+rocketchat,Mid-market & small vendors,startup; open-core (tail review)
+saleor,Mid-market & small vendors,startup; open-core (tail review)
+shopware,Mid-market & small vendors,small company (tail review)
+signoz,Mid-market & small vendors,startup; open-core (tail review)
+sonatype,Mid-market & small vendors,private; small (tail review)
+strapi,Mid-market & small vendors,startup; open-core (tail review)
+supabase,Mid-market & small vendors,startup (tail review)
+"temporal technologies, inc.",Mid-market & small vendors,startup (tail review)
+traefik,Mid-market & small vendors,small company (Traefik Labs) (tail review)
+graylog2,Mid-market & small vendors,small company (tail review)
+outline,Mid-market & small vendors,small company (tail review)
+reportlab,Mid-market & small vendors,small company (tail review)
+zulip,Mid-market & small vendors,small company (tail review)
+open-webui,Mid-market & small vendors,startup (tail review)
+tryghost,Open source,non-profit foundation OSS (Ghost) (tail review)
+signal,Open source,non-profit foundation OSS (tail review)
+nasa,Open source,government OSS (tail review)
+nationalsecurityagency,Open source,government OSS (Ghidra) (tail review)
+cern,Open source,research-institution OSS (ROOT) (tail review)
+esa,Open source,research-institution OSS (tail review)
+webkit,Open source,community OSS (Apple-led) (tail review)
+opensuse,Open source,community OSS (tail review)
+apparmor,Open source,community OSS (tail review)
+asterisk,Open source,community OSS (tail review)
+axios,Open source,widely used OSS library (tail review)
+bytecodealliance,Open source,foundation OSS (tail review)
+capstone-engine,Open source,community OSS (tail review)
+coturn,Open source,community OSS (tail review)
+crossplane,Open source,CNCF project (tail review)
+cz.nic,Open source,non-profit OSS (Knot) (tail review)
+dcm4che,Open source,community OSS (medical imaging) (tail review)
+electron,Open source,OpenJS Foundation (tail review)
+etcd-io,Open source,CNCF project (tail review)
+exim,Open source,community OSS (tail review)
+frrouting,Open source,Linux Foundation project (tail review)
+go-git,Open source,community OSS library (tail review)
+go-jose,Open source,community OSS library (tail review)
+jqlang,Open source,community OSS (tail review)
+jhy,Open source,widely used OSS library (jsoup) (tail review)
+libass,Open source,community OSS library (tail review)
+libexpat,Open source,community OSS library (tail review)
+libgit2,Open source,community OSS library (tail review)
+libssh2,Open source,community OSS library (tail review)
+libvips,Open source,community OSS library (tail review)
+libyang,Open source,community OSS library (tail review)
+lodash,Open source,OpenJS / widely used library (tail review)
+mapserver,Open source,OSGeo project (tail review)
+msgpack,Open source,community OSS library (tail review)
+mutt,Open source,community OSS (tail review)
+nats-io,Open source,CNCF project (tail review)
+opencontainers,Open source,Linux Foundation project (tail review)
+opensc,Open source,community OSS (tail review)
+openprinting,Open source,Linux Foundation project (CUPS) (tail review)
+opensips,Open source,community OSS (tail review)
+powerdns,Open source,community OSS (tail review)
+proftpd,Open source,community OSS (tail review)
+pyca,Open source,community OSS library (cryptography) (tail review)
+py-pdf,Open source,community OSS library (tail review)
+radareorg,Open source,community OSS (tail review)
+randombit,Open source,community OSS library (Botan) (tail review)
+squid-cache,Open source,community OSS (tail review)
+transmission,Open source,community OSS (tail review)
+twigphp,Open source,community OSS library (tail review)
+vim,Open source,community OSS (tail review)
+volcano-sh,Open source,CNCF project (tail review)
+winfsp,Open source,community OSS (tail review)
+phpbb,Open source,community OSS (tail review)
+smarty-php,Open source,community OSS library (tail review)
+samtools,Open source,research OSS (tail review)
+pnggroup,Open source,community OSS library (libpng) (tail review)
+michaelrsweet,Open source,widely used OSS (CUPS/PDFio maintainer) (tail review)
+dhis2,Open source,community OSS (health information) (tail review)
+orthanc,Open source,community OSS (medical imaging) (tail review)
+misp,Open source,community OSS (threat intel) (tail review)
+spinnaker,Open source,CD Foundation project (tail review)
+gitoxide,Open source,community OSS (tail review)
+gitoxidelabs,Open source,community OSS (tail review)
+opencryptoki,Open source,community OSS (tail review)
+cure53,Open source,OSS library (DOMPurify) (tail review)
+mganss,Open source,OSS library (HtmlSanitizer) (tail review)
+thejoshwolfe,Open source,widely used OSS library (yauzl) (tail review)
+inikulin,Open source,widely used OSS library (parse5) (tail review)
+raszi,Open source,widely used OSS library (node-tmp) (tail review)
+steveukx,Open source,widely used OSS library (simple-git) (tail review)
+patriksimek,Open source,widely used OSS library (vm2) (tail review)
+alanxz,Open source,OSS library (rabbitmq-c) (tail review)
+neutrinolabs,Open source,community OSS (xrdp) (tail review)
+nette,Open source,community OSS framework (tail review)
+getgrav,Open source,community OSS CMS (tail review)
+grav,Open source,community OSS CMS (tail review)
+go-vikunja,Open source,community OSS (tail review)
+filebrowser,Open source,community OSS (tail review)

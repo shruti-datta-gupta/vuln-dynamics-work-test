@@ -1,0 +1,102 @@
+{
+  "q1": {
+    "bvi_2026_cves": 2501,
+    "bvi_2026_with_record": 2496,
+    "bvi_in_kev": 11,
+    "bvi_kev_rate": 0.004398240703718513,
+    "all_2026_published": 119540,
+    "all_2026_rejected": 1698,
+    "kev_2026": 290,
+    "kev_rate_all_2026": 0.002425966203781161,
+    "bvi_share_of_kev_2026": 0.03793103448275862,
+    "bvi_share_of_all_2026": 0.02092186715743684,
+    "exploitation_rate_ratio": 1.8129851507672794
+  },
+  "labs_in_overlap": {
+    "Hacktron AI": 2,
+    "Calif.io": 2,
+    "XINT": 1,
+    "Microsoft": 1,
+    "Horizon3.ai": 1,
+    "Striga": 1,
+    "Anthropic": 1,
+    "Neo": 1,
+    "OpenAI": 1
+  },
+  "agents_in_overlap": {
+    "Unknown": 3,
+    "Hacktron AI": 2,
+    "Xint Code": 1,
+    "MDASH": 1,
+    "Striga": 1,
+    "Claude": 1,
+    "Neo AI Engineer": 1,
+    "Codex": 1
+  },
+  "sector_distribution": [
+    {
+      "sector": "Hyperscalers",
+      "All AI-found (BVI 2026)": 340,
+      "All exploited (KEV 2026)": 49,
+      "AI-found & exploited": 2,
+      "All AI-found (BVI 2026) %": 13.6,
+      "All exploited (KEV 2026) %": 16.9,
+      "AI-found & exploited %": 18.2
+    },
+    {
+      "sector": "Large vendors",
+      "All AI-found (BVI 2026)": 35,
+      "All exploited (KEV 2026)": 65,
+      "AI-found & exploited": 0,
+      "All AI-found (BVI 2026) %": 1.4,
+      "All exploited (KEV 2026) %": 22.4,
+      "AI-found & exploited %": 0.0
+    },
+    {
+      "sector": "Mid-market & small vendors",
+      "All AI-found (BVI 2026)": 268,
+      "All exploited (KEV 2026)": 133,
+      "AI-found & exploited": 2,
+      "All AI-found (BVI 2026) %": 10.7,
+      "All exploited (KEV 2026) %": 45.9,
+      "AI-found & exploited %": 18.2
+    },
+    {
+      "sector": "Open source",
+      "All AI-found (BVI 2026)": 1689,
+      "All exploited (KEV 2026)": 33,
+      "AI-found & exploited": 6,
+      "All AI-found (BVI 2026) %": 67.5,
+      "All exploited (KEV 2026) %": 11.4,
+      "AI-found & exploited %": 54.5
+    },
+    {
+      "sector": "Plugins & small projects",
+      "All AI-found (BVI 2026)": 169,
+      "All exploited (KEV 2026)": 10,
+      "AI-found & exploited": 1,
+      "All AI-found (BVI 2026) %": 6.8,
+      "All exploited (KEV 2026) %": 3.4,
+      "AI-found & exploited %": 9.1
+    }
+  ],
+  "ransomware_known_overlap": 1,
+  "ransomware_known_kev2026": 20,
+  "median_days_to_kev_overlap": 9.0,
+  "median_days_to_kev_kev2026": 4.0,
+  "epss_median_bvi_in_kev": 0.98393,
+  "epss_median_bvi_not_kev": 0.00362,
+  "epss_median_kev2026": 0.36657,
+  "bvi_sector_source": {
+    "manual": 2428,
+    "rule": 73
+  },
+  "bvi_rule_sector_counts": {
+    "Plugins & small projects": 56,
+    "Open source": 17
+  },
+  "microsoft_effect": {
+    "bvi_microsoft": 269,
+    "kev_microsoft": 33
+  }
+}

@@ -1,0 +1,6 @@
+.venv/
+cvelistV5/
+epss_scores/
+.DS_Store
+__pycache__/
+Anthropic-Credited-CVEs/
